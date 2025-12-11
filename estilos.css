@@ -1,0 +1,121 @@
+﻿body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    background: #f0f0f0;
+}
+
+#mensajeCompletado {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 20px 40px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    font-size: 22px;
+    font-weight: bold;
+}
+
+h1 {
+    text-align: center;
+}
+
+#crucigrama {
+    display: grid;
+    grid-template-columns: repeat(1, auto);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+#crucigrama, #pistas {
+    text-align: center;
+}
+
+#crucigrama-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 80vh;
+}
+
+#tablero {
+    margin: 10px 0;
+}
+
+#tablero {
+    display: grid;
+    gap: 2px;
+    margin-top: 20px;
+}
+
+.celda {
+    width: 34px;
+    height: 34px;
+    text-align: center;
+    font-size: 18px;
+    box-sizing: border-box;
+}
+
+.cell.vacio {
+    background: #222;
+}
+
+.celda-input {
+    background: transparent;
+    outline: none;
+}
+
+    .celda-input.fija {
+        font-weight: bold;
+    }
+
+    .celda-input.correcta {
+        color: #fff;
+    }
+
+.numero-palabra {
+    position: absolute;
+    top: 1px;
+    left: 3px;
+    font-size: 10px;
+    font-weight: bold;
+    color: #000;
+}
+
+.vacio {
+    background: #ddd;
+    border: 1px solid #bbb;
+}
+
+.celda:not(.vacio) {
+    background: white;
+    border: 1px solid #999;
+}
+
+.correcta {
+    background: skyblue !important;
+    color: #000;
+}
+
+.palabra input {
+    width: 30px;
+    height: 30px;
+    margin: 3px;
+    text-align: center;
+    font-size: 18px;
+}
+
+.numero-pista {
+    color: #333;
+    opacity: 0.9;
+}
+
+.pista-item {
+    margin: 4px 0;
+}
